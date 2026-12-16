@@ -2,15 +2,15 @@
 
 **`cloud engineer/ Devops)`**
 
-"Hello, I'm Ahmed, 
+## Hi, I'm Ahmed 👋
 
-- I’m currently compiling my projects/lab writeups and obtaining my **Sec+ & CySA+ certifications.**
+- 🔭 I'm documenting my **projects and lab write-ups**: cloud builds, networking fabrics, and home lab experiments
+- 🚀 I'm working toward the **AWS Certified Machine Learning Engineer – Associate**
+- 🧠 I'm learning **Python scripting** for automation, security tooling, and infrastructure-as-code
+- 🏗️ I build and break things in my **home lab**: Proxmox, EVPN/VXLAN, and Kubernetes
+- 👥 I'm open to collaborating on **cloud security, threat detection, home labs**, and anything at the intersection of infrastructure and AI
+- 📜 **Certs:** AWS Solutions Architect – Associate · CCNA · Security+
 
-- 🚀 working towards obtaining my AWS Certified Cloud Practitioner & Azure Fundamentals certifications.
-
-- 🧠 I’m learning **Python scripting  & Cloud Detection/Response for Azure.**
-
-- 👥 I’m always interesed to collaborate on **Cloud Security Projects,Threat Detection, Home Labs & more.**
 
   
 ![github-contribution-grid-snake](https://user-images.githubusercontent.com/109401839/212478926-900d4c1f-7cc6-4334-a601-523e4f7c5a62.svg)
